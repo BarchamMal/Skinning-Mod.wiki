@@ -39,7 +39,7 @@ We welcome contributions from the community to enhance The Skinning Mod:
 - Artists can contribute new textures, models, and visual assets.
 - Creative individuals can provide feedback, suggestions, and ideas for future development.
 
-For information on how to contribute, refer to the [Contributing Guide](contributing.md).
+For information on how to contribute, refer to the [Contributing Guide](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide.
 
 ## Credits
 
