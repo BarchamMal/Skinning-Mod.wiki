@@ -22,7 +22,7 @@ To install The Skinning Mod, follow these steps:
 - Step 3: Place the mod files into the 'mods' folder in your Minecraft directory.
 - Step 4: Launch Minecraft and enjoy playing with the mod!
 
-For detailed installation instructions, refer to the [Installation Guide](installation.md).
+For detailed installation instructions, refer to the [Installation Guide](https://github.com/BarchamMal/Skinning-Mod/wiki/Installation-Guide).
 
 ## Usage
 
