@@ -29,9 +29,8 @@ For detailed installation instructions, refer to the [Installation Guide](instal
 Learn how to use The Skinning Mod to its full potential:
 - Explore the various creatures you can skin and the resources you can obtain.
 - Understand the gameplay changes introduced by the mod.
-- Discover tips and tricks for efficient resource management.
 
-For detailed usage instructions, refer to the [Usage Guide](usage.md).
+For detailed usage instructions, refer to the [Usage Guide](https://github.com/BarchamMal/Skinning-Mod/wiki/Usage-Guide).
 
 ## Contributing
 
