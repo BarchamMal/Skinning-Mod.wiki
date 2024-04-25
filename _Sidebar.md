@@ -1,9 +1,9 @@
-[Home](https://github.com/BarchamMal/Skinning-Mod/wiki)
+# [Home](https://github.com/BarchamMal/Skinning-Mod/wiki)
 
-[Contributing](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide)
+## [Installation](https://github.com/BarchamMal/Skinning-Mod/wiki/Installation-Guide)
 
-[Credits](https://github.com/BarchamMal/Skinning-Mod/wiki/Credits)
+## [Usage](https://github.com/BarchamMal/Skinning-Mod/wiki/Usage-Guide)
 
-[Installation](https://github.com/BarchamMal/Skinning-Mod/wiki/Installation-Guide)
+## [Contributing](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide)
 
-[Usage](https://github.com/BarchamMal/Skinning-Mod/wiki/Usage-Guide)
+## [Credits](https://github.com/BarchamMal/Skinning-Mod/wiki/Credits)
