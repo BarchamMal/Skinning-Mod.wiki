@@ -18,3 +18,4 @@ For the code:
 1. [Meats](https://github.com/BarchamMal/Skinning-Mod/wiki/Meats)
 2. [ItemGrouper](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouper-Class)
 3. [ItemGrouped](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouped-Class)
+4. [CarcaseItem](https://github.com/BarchamMal/Skinning-Mod/wiki/CarcaseItem)
