@@ -74,7 +74,7 @@ Below are examples of the supported loot table formats:
         - 'minecraft:brown_wool'
         - 'minecraft:gray_wool'
   ```
-Here there would be equal chances that any of these items would drop, and the min-max would be 8.
+  Here there would be equal chances that any of these items would drop, and the min-max would be 8.
 
 ```yaml
 example_item:
