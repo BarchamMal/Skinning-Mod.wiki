@@ -14,7 +14,7 @@ python create_item_models.py <yaml_file> <output_dir>
 Example usage:
 
 ```sh
-python create_item_models.py items.yaml models/items
+python create_simple_items.py src/main/resources/assets/tsm/models/auto/items.yaml src/main/resources/assets/tsm/models/item
 ```
 
 ## YAML Format
