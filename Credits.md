@@ -1,7 +1,16 @@
 # Credits
 
-The Skinning Mod is the result of my solo effort. I, BarchamMal, am the sole developer and creator of this mod. From code implementation to design decisions, I have been responsible for every aspect of its development.
+Like I said, I made this alone, no one helped me. It's only me. Is that enough yet? Okay, good.
 
-If you're interested in contributing to The Skinning Mod and becoming a part of its development journey, please refer to the [Contributing Guide](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide) for more information.
+## Credits:
+- Code: BarchamMal
+- Art: BarchamMal
+- Ideas: BarchamMal
+
+* Bad Code: BarchamMal
+* Bad Art: BarchamMal
+* Bad Ideas: BarchamMal
+
+If you want to help improve this mod, well, thank you. The guide for that is this: [Contributing Guide](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide).
 
 Thank you for your interest and support!
