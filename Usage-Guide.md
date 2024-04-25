@@ -1,19 +1,29 @@
 # Usage Guide
 
-Welcome to The Skinning Mod! This guide will help you understand how to use the mod effectively and make the most out of its features.
+## Skinning Creature Carcases
 
-## Understanding Creature Carcasses
+Okay, first of all, you can no more kill a creature and get its drops immediately. You must, after killing a creature, skin it. So first you'll need a sword...
 
-In The Skinning Mod, when you defeat a creature, it will drop a carcass instead of its usual drops. These carcasses contain various resources that can be obtained by skinning them. You can think of carcasses as the remains of the creature after it has been defeated.
+- Okay. Get yourself a wooden (why not stone? are you *that* impatient?) sword.
+- Kill an animal, let's say a pig for example.
+- Note that it did not die as quickly as normal, and also note that instead of dropping two pork chop it dropped a `Dead Pig` item.
+- Nice... now, what do I do with a Dead Pig?! Well, you put the dead pig in your offhand, the wooden (still not got a stone sword? really?) sword in you're mainhand, and interact (right click).
+- You'll notice that now you have a `Soft Hide` (or maybe not, if your hotbar is full) in your inventory.
+- Leave that alone for now, you'll notice the once-was-`Dead Pig` is now a `Skinned Dead pig`.
+- Okay, sweet, interact (right click) again.
+- Okay, now you should have 24 `Raw Porkchop`, 24 `Ground Pork`, 8 `Bacon`, 4 `Ham`, and 2 `Rib`s.
+- Okay, now the `Skinned Dead Pig` is a Pig Skeleton.
+- Interact (right click) once more, and it will disappear.
+- Notice that you now have 8 `Bones` in your inventory.
+- Lastly, put the `Soft Hide` in your off hand and interact.
+- You'll get 8 leather from that.
+- Well, that's it, follow the same steps for pretty much any carcase, and you'll get the same types of results.
 
-## Simplified Inventory Management
+## Benefits of Carcases
+What on earth could be the benefits of carcases? I'll tell you.
 
-One of the key benefits of The Skinning Mod is its impact on inventory management. With the introduction of carcasses, inventory space becomes less of a concern as you can carry multiple carcasses instead of individual drops from each creature. This streamlines the process of collecting resources and reduces the need for frequent inventory management.
+- First of all, one `Dead Pig` takes up less space than 2-3 `Raw Porkchop`. And as it's the same for all carcases, you can hold a *lot* more items in your inventory if you don't skin them right away. So, umm, don't skin them till you need to. Also, they stack and you can skin multiple at once.
 
-## Abundance of Food Resources
+- Secondly, I'm going a bit more on the realistic side as for the drops. Who ever heard of killing 8-12 cows to get enough leather to make a leather shirt, helmet, pants, and boots? Who ever heard of getting only almost enough food for one day from a *whole pig*!?
 
-Another significant aspect of The Skinning Mod is the abundance of food resources it provides. Since each creature drops a carcass containing various food items, obtaining food becomes much easier and more efficient. Players no longer need to rely solely on farming or hunting for food, as they can obtain a variety of food items simply by skinning creatures.
-
-With these features, The Skinning Mod offers a unique and immersive gameplay experience, allowing players to focus more on exploration and other aspects of Minecraft without being burdened by inventory constraints or food scarcity.
-
-Feel free to experiment with different creatures and carcasses to discover the full range of resources available in the mod. Enjoy exploring the world of Minecraft with The Skinning Mod!
+- Thirdly, I will be adding drops if there are none currently. And that means, the wither, the ender dragon, iron golems, etc *will* drop carcases.
