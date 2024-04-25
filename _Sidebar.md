@@ -13,3 +13,4 @@
 #### [ItemGrouper](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouper-Class)
 #### [ItemGrouped](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouped-Class)
 #### [Meats](https://github.com/BarchamMal/Skinning-Mod/wiki/Meats)
+#### [CarcaseItem](https://github.com/BarchamMal/Skinning-Mod/wiki/CarcaseItem)
