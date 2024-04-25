@@ -19,3 +19,9 @@ For the code:
 2. [ItemGrouper](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouper-Class)
 3. [ItemGrouped](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouped-Class)
 4. [CarcaseItem](https://github.com/BarchamMal/Skinning-Mod/wiki/CarcaseItem)
+---
+5. [YAML To JSON Loot Table Converter](https://github.com/BarchamMal/Skinning-Mod/wiki/YAML-to-JSON-Loot-Table-Converter)
+6. [Entity Loot Table Creator](https://github.com/BarchamMal/Skinning-Mod/wiki/Entity-Loot-Table-Creator)
+7. [Carcase Item Model Creator](https://github.com/BarchamMal/Skinning-Mod/wiki/Carcase-Item-Model-Creator)
+8. [Simple Item Model Creator](https://github.com/BarchamMal/Skinning-Mod/wiki/Simple-Item-Model-Creator)
+9. [Recipe And Advancement Updater](https://github.com/BarchamMal/Skinning-Mod/wiki/Recipe-and-Advancement-Updater)
