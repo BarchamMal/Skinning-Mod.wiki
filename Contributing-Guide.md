@@ -1,35 +1,37 @@
 # Contributing Guide
 
-Thank you for considering contributing to The Skinning Mod! Your contributions are highly valued and can help improve the mod for the entire community. Here's how you can contribute:
+Thank you for even considering helping improve this mod! Not many have. And by "Not many" I mean "none". Here's how you can contribute:
 
 ## Programmers
 
-If you're a programmer, you can contribute to The Skinning Mod by:
-- Fixing bugs and issues reported by the community.
-- Implementing new features and enhancements to the mod.
-- Optimizing existing code for better performance.
-
-To get started, check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues) for any open tasks or suggestions. Fork the repository, make your changes, and submit a pull request for review.
+Okay, you all probably know how to help... *But*, if you happen not to know how to help, I'll explain.
+1. Issues, check out the [issues](https://github.com/BarchamMal/Skinning-Mod/issues) and work on resolving them.
+2. Uncommented code, check out the source and find some code which needs comments. Even make an [issue](https://github.com/BarchamMal/Skinning-Mod/issues/new) about it if need be. I'll answer any questions asked about the code.
+3. New features, if you want to add some feature, either make a [issue](https://github.com/BarchamMal/Skinning-Mod/issues/new) so I can decide if it will be in the mod or not *before* you add it (Recommended) or, if you want to skip that part cause you're so sure I'll like it there's no need to ask me, (Highly discouraged, I'm Chaotic Neutral) then just fork the repo, make the changes, make a PR, and see what I say.
 
 ## Artists
 
-As an artist, you can contribute to The Skinning Mod by:
-- Creating new textures, models, and visual assets for creatures, carcasses, and other in-game elements.
-- Improving the overall visual experience of the mod by designing appealing graphics.
+Okay, you're not as much on the technical side as a programmer. So, I'd understand if you don't know how to contribute.
+1. Like everyone, check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues). I'm sure there are some art-related ones.
+2. Find something that looks low quality, fix it up (at least, it's fixed in *your* opinion) Create a PR, wait for me to get back to you and tell you that it's not good enough, etc.
+3. Or, if you really want to help, make some art for something that I have not had the chance to make myself. This is preferred, because then I can focus on the code and less on the art.
 
-Feel free to browse the mod's repository and identify areas where your artistic skills can make a difference. Once you've created your artwork, submit it as part of a pull request for review.
+Okay, I *know* that some of the art I made is not-so-great... reason being: I'm a artist and a programmer, when I'm programming (like when I create Minecraft mods alone) art gets in the way, so, to solve that, I rush through it... the problem with that is then I'm not doing very high quality work...
 
 ## Creative Individuals
 
-Even if you're not a programmer or artist, you can still contribute to The Skinning Mod by:
-- Providing feedback and suggestions for improving the mod's gameplay, features, and user experience.
-- Reporting bugs and issues encountered while using the mod.
-- Sharing your ideas for new content or mechanics that could be implemented in future updates.
+Okay, now, listen up because even creativity has rules.
+1. First of all, check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues). Make sure your ideas are not already suggested, because there's no reason to suggest them twice.
+2. Remember, I only want to work on Carcases right now, until they're finished. This means, though you can give suggestions, they will not be implemented until a while in the future.
+3. I'm going to want to mesh this mod in with Minecraft as well as I can. Every single component will be used. Or, at least, that is my goal. If you have ideas for that, send em over, I could sure use em.
 
-Your creative input is invaluable and can help shape the direction of the mod's development. Don't hesitate to share your thoughts and ideas with the mod's community through GitHub issues or discussions.
+## None of the Above
 
-## Getting Started
+Okay, okay, here we go. If you're not an artist, or a programmer, or creative, well, here are your instructions.
+1. Check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues). You can help there by answering questions you know the answers to.
+2. Make a [new issue](https://github.com/BarchamMal/Skinning-Mod/issues/new). Make new issues for problems which do not already have issues.
+3. Lang files, how many languages are there in the world? I don't know and probably don't want to. If you're not a native English speaker, or if you've taken the trouble to learn another language, just go ahead and create a lang file, make a PR, and wait for me to merge it. There probably won't be too much chatter before I merge it, cause I only know English.
 
-To get started with contributing to The Skinning Mod check the existing issues and pull requests for tasks that you can work on, or feel free to open a new issue to discuss your ideas.
+## Thanks
 
-Thank you for your interest in contributing to The Skinning Mod. Together, we can make the mod even better for all players to enjoy!
+Lastly, I just want to say how much I appreciate any help you give, making a mod is not easy... especially if it's a mod to practically rewrite the normal gameplay. So, **Thank you very much** for helping with The Skinning Mod!
