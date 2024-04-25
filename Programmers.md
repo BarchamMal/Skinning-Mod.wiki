@@ -15,6 +15,6 @@ First of all, I'd like to tell you a bit about my code and vision for this proje
 4. Also, not much later, indeed just after I finish carcases, I would like to add mixins to make all animals and probably creatures a bit harder to kill
 
 For the code:
-1. [Meats]()
-2. [ItemGrouper]()
-3. [Carcases]()
+1. [Meats](https://github.com/BarchamMal/Skinning-Mod/wiki/Meats)
+2. [ItemGrouper](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouper-Class)
+3. [ItemGrouped](https://github.com/BarchamMal/Skinning-Mod/wiki/ItemGrouped-Class)
