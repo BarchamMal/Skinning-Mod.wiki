@@ -40,4 +40,4 @@ ItemGrouped groupedBlock = new ItemGrouped(ItemGroups.CARCASES_GROUP, LLAMA_CARC
 Item associatedItem = groupedItem.getItem();
 ```
 
-These examples demonstrate how the `ItemGrouped` class can be used to represent items or blocks grouped within specified item groups in The Skinning Mod. It provides a convenient way to organize and access grouped items or
+These examples demonstrate how the `ItemGrouped` class can be used to represent items or blocks grouped within specified item groups in The Skinning Mod. It provides a convenient way to organize and access grouped items or blocks.
