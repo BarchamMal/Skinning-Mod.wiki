@@ -1,22 +1,18 @@
-# Entity Loot Table Creator
-
 This Python script creates JSON loot tables for entities dropping one item (their carcase) based on a YAML file and saves them to the specified output directory.
 
 ## Usage
 
 To use the script, run it from the command line with the following arguments:
 
-```
+```sh
 python create_entity_tables.py <yaml_file> <output_dir>
-
 ```
-
 - `yaml_file`: Path to the input YAML file containing a list of entities.
 - `output_dir`: Directory to save the generated JSON loot tables.
 
 Example usage:
 
-```
+```sh
 python create_entity_tables.py src/main/resources/data/minecraft/loot_tables/auto/mobs.yml src/main/resources/data/minecraft/loot_tables/entities
 ```
 
