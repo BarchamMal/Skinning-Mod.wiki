@@ -1,11 +1,8 @@
 # Installation Guide
 
-To install The Skinning Mod, follow these steps:
+These instructions are for those using CurseForge.
 
-1. **Download the mod files**: Visit [GitHub](https://github.com/BarchamMal/Skinning-Mod) and download the mod files.
-2. **Install Fabric Mod Loader**: If you haven't already, download and install Fabric Mod Loader for Minecraft.
-3. **Place the mod files**: Locate the 'mods' folder in your Minecraft directory. Copy the mod files you downloaded from GitHub into this folder.
-4. **Launch Minecraft**: Once the mod files are in place, launch Minecraft using Fabric Mod Loader.
-5. **Enjoy**: You're now ready to enjoy playing with The Skinning Mod!
-
-If you encounter any issues during installation, refer to the troubleshooting section or seek assistance from the mod's community.
+1. **Download the mod files**: Go to the [Actions](https://github.com/BarchamMal/Skinning-Mod/actions), click on the newest workflow run, at the bottom of the page there should be a link called `[Artifacts]` click it and it will download them.
+2. **Make a new profile**: Make a new CurseForge Minecraft Fabric profile for which ever version of Minecraft The Skinning mod currently supports.
+3. **Add the mod**: There should be a file `the-skinning-mod-[Version here].jar` which should be in a folder called `Artifacts` which should be in your downloads folder. Add that file into the new profile's mod folder.
+4. **Play and enjoy**: That's it. No more steps, you can now play and enjoy (or maybe not enjoy, but it is to be hoped that you enjoy it) and if you find bugs, or want to contribute, refer to the [ContributingGuide](https://github.com/BarchamMal/Skinning-Mod/wiki/Contributing-Guide)
