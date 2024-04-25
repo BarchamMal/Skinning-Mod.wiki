@@ -4,7 +4,7 @@ This Python script creates carcase item models based on a YAML dictionary and sa
 
 To use the script, run it from the command line with the following arguments:
 
-```
+```sh
 python create_carcases.py <yaml_file> <output_dir>
 ```
 
@@ -13,7 +13,7 @@ python create_carcases.py <yaml_file> <output_dir>
 
 Example usage:
 
-```
+```sh
 python create_carcases.py src/main/resources/assets/tsm/models/auto/carcases.yaml src/main/resources/assets/tsm/models/item
 ```
 
