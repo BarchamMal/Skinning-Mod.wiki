@@ -1,5 +1,3 @@
-# Credits
-
 Like I said, I made this alone, no one helped me. It's only me. Is that enough yet? Okay, good.
 
 ## Credits:
