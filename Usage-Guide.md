@@ -1,5 +1,3 @@
-# Usage Guide
-
 ## Skinning Creature Carcases
 
 Okay, first of all, you can no more kill a creature and get its drops immediately. You must, after killing a creature, skin it. So first you'll need a sword...
