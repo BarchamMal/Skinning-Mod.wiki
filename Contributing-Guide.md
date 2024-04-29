@@ -1,5 +1,3 @@
-# Contributing Guide
-
 Thank you for even considering helping improve this mod! Not many have. And by "Not many" I mean "none". Here's how you can contribute:
 
 ## Programmers
