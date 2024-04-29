@@ -1,5 +1,3 @@
-# Recipe and Advancement Updater
-
 This Python script updates recipe and advancement files based on food items. It takes a template file containing JSON data for recipes or advancements, a YAML file containing a list of food items, and an output directory to save the updated JSON files.
 
 ## Usage
