@@ -1,5 +1,3 @@
-# Installation Guide
-
 These instructions are for those using CurseForge.
 
 1. **Download the mod files**: Go to the [Actions](https://github.com/BarchamMal/Skinning-Mod/actions), click on the newest workflow run, at the bottom of the page there should be a link called `[Artifacts]` click it and it will download them.
