@@ -106,7 +106,9 @@ One of two templates are provided: one for advancements or one for recipes.
   "ingredient": {
     "item": "tsm:<food>"
   },
-  "result": "tsm:cooked_<food>"
+  "result": {
+    "id": "tsm:cooked_<food>"
+  }
 }
 ```
 
