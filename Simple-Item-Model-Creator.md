@@ -22,10 +22,10 @@ python create_simple_items.py src/main/resources/assets/tsm/models/auto/items.ya
 The input YAML file should contain a list of item names:
 
 ```yaml
-- sword
-- shield
-- pickaxe
-- axe
+- apple
+- wheat_seeds
+- stick
+- gold_ingot
 ```
 
 Each item name in the list will be used to generate a corresponding item model.
