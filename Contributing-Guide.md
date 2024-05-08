@@ -20,8 +20,7 @@ Okay, I *know* that some of the art I made is not-so-great... reason being: I'm 
 
 Okay, now, listen up because even creativity has rules.
 1. First of all, check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues). Make sure your ideas are not already suggested, because there's no reason to suggest them twice.
-2. Remember, I only want to work on Carcases right now, until they're finished. This means, though you can give suggestions, they will not be implemented until a while in the future.
-3. I'm going to want to mesh this mod in with Minecraft as well as I can. Every single component will be used. Or, at least, that is my goal. If you have ideas for that, send em over, I could sure use em.
+2. I'm going to want to mesh this mod in with Minecraft as well as I can. Every single component will be used. Or, at least, that is my goal. If you have ideas for that, send em over, I could sure use em.
 
 ## None of the Above
 
@@ -29,6 +28,10 @@ Okay, okay, here we go. If you're not an artist, or a programmer, or creative, w
 1. Check the [issues](https://github.com/BarchamMal/Skinning-Mod/issues). You can help there by answering questions you know the answers to.
 2. Make a [new issue](https://github.com/BarchamMal/Skinning-Mod/issues/new). Make new issues for problems which do not already have issues.
 3. Lang files, how many languages are there in the world? I don't know and probably don't want to. If you're not a native English speaker, or if you've taken the trouble to learn another language, just go ahead and create a lang file, make a PR, and wait for me to merge it. There probably won't be too much chatter before I merge it, cause I only know English.
+
+## Notes
+~Remember, I only want to work on Carcases right now, until they're finished. This means, though you can give suggestions, they will not be implemented until a while in the future.~
+Never mind! I will work on pieces of the mod bit by bit and add carcases when they need added. Why? Cause it's absolutely killing my creativity and mind.
 
 ## Thanks
 
