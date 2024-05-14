@@ -60,7 +60,7 @@ Below are examples of the supported loot table formats:
   rare_skeleton_carcase:
     minecraft:bone: "minecraft:arrow"
   ```
-  Here the bone would be the rare item, there would be a 1 in 20 chance that an bone would drop and a 19 in 20 chance that an arrow would drop.
+  Here the bone would be the rare item, there would be a 1 in 50 chance that an bone would drop and a 49 in 50 chance that an arrow would drop.
 
 - **MultiItem Type**:
 
