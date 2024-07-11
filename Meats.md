@@ -8,7 +8,7 @@ The `Meats.java` file contains definitions for *all* the meats in The Skinning M
 - **POISON_MEAT_FOOD**: Shares the same attributes as `RARE_MEAT_FOOD`, but with a 90% chance of inflicting the poison effect for 5 seconds when raw, and a 40% chance when cooked. Cooked Variant: `COOKED_TOXIC_MEAT_FOOD`
 
 ### Notes
-- The food components are defined in no particular order, but each cooked variant must be defined, registered, and grouped immediately after its raw counterpart.
+- The food items are defined in no particular order, but each cooked variant must be defined, registered, and grouped immediately after its raw counterpart.
 - To maintain code cleanliness, all food items within the file utilize the `createFood()` method.
 
 The `createFood()` method:
